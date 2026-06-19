@@ -1,0 +1,87 @@
+ol{
+    list-style: none;
+    border: 1px solid rgb(250, 248, 248);
+    box-shadow: 1px 1px 10px rgb(238, 237, 237) , -1px -1px 10px rgb(238, 237, 237) ;
+    max-width: 370px;
+    min-height: 170px;
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-left: 455px;
+    padding: 30px;
+    padding-top: 0%;
+    line-height: 30px;
+
+    
+}
+
+.break{
+    width: 110px;
+}
+
+.bin,.edit{
+    border: none;
+    background-color: white;
+}
+.line{
+    border-bottom: 1px solid rgb(236, 235, 235) ;
+    display: flex;
+    /* justify-content: space-between; */
+}
+li{
+    font-size: 25px;
+    cursor: pointer;
+    /* border: 1px solid black; */
+    width: 270px;
+    margin-right: 10px;
+    word-break: break-all;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+}
+h1{
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+input{
+    width: 300px;
+    height: 40px;
+    border: 2px solid rgb(24, 23, 23);
+    border-radius: 10px;
+    font-size: large;
+    padding-left: 5px;
+    outline: none;
+}
+.bin{
+    font-size: x-large;
+    /* margin-left: 200px; */
+}
+.edit{
+    font-size: x-large;
+}
+.inp{
+    display: flex;
+    justify-content: center;
+}
+
+.inp > button{
+    margin-left: 5px;
+    font-size: large;
+    height: 45px;
+    width: 100px ;
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+}
+
+.inp > button:hover{
+    border: 1px solid rgb(250, 248, 248);
+    box-shadow: 1px 1px 10px rgb(238, 237, 237) , -1px -1px 10px rgb(238, 237, 237) ;
+}
+
+input:focus{
+    border: 1px solid rgb(250, 248, 248);
+    box-shadow: 1px 1px 10px rgb(238, 237, 237) , -1px -1px 10px rgb(238, 237, 237) ;
+}
+
